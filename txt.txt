@@ -1,0 +1,7 @@
+1 Deep Miner
+Implementieren Sie eine dreidimensionale Spielwelt mit einer L¨ange, Breite und H¨ohe von
+zumindest 5x5x10 (x-, y- und z-Koordinate). Diese Felder sollen zu Beginn zuf¨allige Werte
+zwischen 1 und 9 erhalten. Danach soll es m¨oglich sein, aus mehreren Minenrobotern einen zu
+w¨ahlen, mit dem man dann gegen den Computer rundenweise antritt und versucht, m¨oglichst
+viele Punkte aus der Spielwelt abzubauen. Alternativ soll auch der Computer gegen sich selbst
+antreten k¨onnen.
